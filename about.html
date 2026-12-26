@@ -1,182 +1,401 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"  />
-    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <title>About Us</title>
 </head>
+
 <body>
-  <div class="navbar">
-   <div class="logo">Dj<span class="dot">.</span></div>
-    <nav class="nav-links">
-      <a href="index.html" class="active">Home</a>
-      <a href="dj.html">DJs</a>
-      <a href="#">Shows <span class="caret">▾</span></a>
-      <a href="event.html">Events</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-      <i id="toggle" class="harmburger"></i>
-    </nav>
-   </div>
-   <div class="our">
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+
+        <div class="logo">Dj<span class="dot">.</span></div>
+
+        <nav class="nav-links" id="navLinks">
+
+            <a href="index.html" class="active">Home</a>
+
+            <a href="dj.html">DJs</a>
+
+            <div class="shows-wrap">
+
+                <button type="button" id="showsBtn" aria-expanded="false" aria-controls="menu">
+                    Shows <span class="caret">▾</span>
+                </button>
+
+                <ul id="menu" hidden>
+                    <li><a href="morning.html">Morning</a></li>
+                    <li><a href="drive.html">Drive</a></li>
+                    <li><a href="night.html">Night</a></li>
+                    <li><a href="shows.html">All Shows</a></li>
+                </ul>
+
+            </div>
+
+            <a href="event.html">Events</a>
+
+            <a href="about.html">About</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+    <!-- END NAVBAR -->
+
+
+    <!-- ABOUT HERO SECTION -->
+    <div class="our">
+
         <h1 class="mainer-title">About Us</h1>
+
         <p class="sect-subtitle">
-        Events every night, join with us! Lorem ipsum dolor sit amet,<br>
-        consectetur adipisicing elit. Adipisci, ad!
+            Events every night, join with us! Lorem ipsum dolor sit amet,<br>
+            consectetur adipisicing elit. Adipisci, ad!
         </p>
+
         <a href="#" class="btn-joins">JOIN US</a>
+
     </div>
+    <!-- END ABOUT HERO SECTION -->
+
+
+    <!-- MUSIC SECTION -->
     <div class="music-section">
-    <div class="image-container">
-      <img src="image/dj5.jpg" class="music-img" />
-      <button class="play-btn" id="farm">
-        <span class="play-icon"></span>
-      </button>
+
+        <div class="image-container">
+
+            <img src="image/dj5.jpg" class="music-img" alt="DJ performing music">
+
+            <button class="play-btn" id="farm" type="button" aria-label="Play video">
+                <span class="play-icon"></span>
+            </button>
+
+        </div>
+
+
+        <div class="content-container">
+
+            <h2 class="title">We Love Music</h2>
+
+            <p class="subtitle">Join with us today</p>
+
+            <p class="description">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Quam facere a excepturi quod impedit rerum ipsum totam
+                incidunt, necessitatibus id veritatis maiores quos saepe
+                dolore commodi magnam fugiat. Incidunt, omnis.
+            </p>
+
+            <p class="description">
+                Nobis quae eaque facere architecto eligendi, voluptas quasi,
+                blanditiis aperiam possimus inventore quis nam! Cupiditate
+                necessitatibus, voluptatem excepturi placeat exercitationem
+                quos vitae ut vero dolorem, provident sit odio porro facere.
+            </p>
+
+            <a href="#" class="join-btn">JOIN US</a>
+
+        </div>
+
     </div>
-    <div class="content-container">
-      <h2 class="title">We Love Music</h2>
-      <p class="subtitle">Join with us today</p>
-      <p class="description">
-        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam facere a excepturi quod impedit rerum ipsum totam incidunt, necessitatibus id veritatis maiores quos saepe dolore commodi magnam fugiat. Incidunt, omnis.
-      </p>
-      <p class="description">
-        Nobis quae eaque facere architecto eligendi, voluptas quasi, blanditiis aperiam possimus inventore quis nam! Cupiditate necessitatibus, voluptatem excepturi placeat exercitationem quos vitae ut vero dolorem, provident sit odio porro facere.
-      </p>
-      <a href="#" class="join-btn">JOIN US</a>
-    </div>
-</div>
-<div class="team">
+    <!-- END MUSIC SECTION -->
+
+
+    <!-- OUR TEAM SECTION -->
+    <div class="team">
+
         <h2>OUR TEAM</h2>
+
         <div class="title-underline"></div>
-    <div class="gallery-grid">
-    <div class="cardss">
-      <img src="image/person_1.jpg">
-      <div class="card-overlay">
-        <h4 class="member-name">Megan Smith</h4>
-        <span class="member-role">Creative Director</span>
-        <p class="member-bio">Lorem ipsum dolor sit amet consectetur adipisicing elit ullam reprehenderit nemo.</p>
-        <div class="social-links">
-          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#"><i class="fa-brands fa-twitter"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
-      </div>
-    </div>
-    <div class="cardss">
-      <img src="image/person_2.jpg">
-      <div class="card-overlay">
-        <h4 class="member-name">Brooke Cagle</h4>
-        <span class="member-role">Music Producer</span>
-        <p class="member-bio">Lorem ipsum dolor sit amet consectetur adipisicing elit ullam reprehenderit nemo.</p>
-        <div class="social-links">
-          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#"><i class="fa-brands fa-twitter"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
-      </div>
-    </div>
-    <div class="cardss">
-      <img src="image/person_3.jpg">
-      <div class="card-overlay">
-        <h4 class="member-name">Philip Martin</h4>
-        <span class="member-role">Lead DJ</span>
-        <p class="member-bio">Lorem ipsum dolor sit amet consectetur adipisicing elit ullam reprehenderit nemo.</p>
-        <div class="social-links">
-          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#"><i class="fa-brands fa-twitter"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
-      </div>
-    </div>
-    <div class="cardss">
-      <img src="image/person_4.jpg">
-      <div class="card-overlay">
-        <h4 class="member-name">Sarah Jenkins</h4>
-        <span class="member-role">Sound Engineer</span>
-        <p class="member-bio">Lorem ipsum dolor sit amet consectetur adipisicing elit ullam reprehenderit nemo.</p>
-        <div class="social-links">
-          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#"><i class="fa-brands fa-twitter"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
-      </div>
-    </div>
-    <div class="cardss">
-      <img src="image/person_5.jpg">
-      <div class="card-overlay">
-        <h4 class="member-name">Jessica Bell</h4>
-        <span class="member-role">Event Organizer</span>
-        <p class="member-bio">Lorem ipsum dolor sit amet consectetur adipisicing elit ullam reprehenderit nemo.</p>
-        <div class="social-links">
-          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#"><i class="fa-brands fa-twitter"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
-      </div>
-    </div>
-    <div class="cardss">
-      <img src="image/person_6.jpg">
-      <div class="card-overlay">
-        <h4 class="member-name">David Miller</h4>
-        <span class="member-role">Resident Host</span>
-        <p class="member-bio">Lorem ipsum dolor sit amet consectetur adipisicing elit ullam reprehenderit nemo.</p>
-        <div class="social-links">
-          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#"><i class="fa-brands fa-twitter"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
-      </div>
-    </div>
-  </div>
-  <footer class="footer">
-    <div class="footer-grid">
-      <div class="footer-col">
-        <h3 class="widget-title">About Us</h3>
-        <p class="about-text">
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quas animi facilis dolor rerum repellendus illo.
-        </p>
-        <h3 class="widget-title">Navigations</h3>
-        <ul class="nav-list">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">DJs</a></li>
-          <li><a href="#">News</a></li>
-          <li><a href="#">Top 20 of the week</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h3 class="widget-title">Follow Us</h3>
-        <div class="social-icons">
-          <a href="#"><i class="fa-brands fa-facebook"></i></a>
-          <a href="#"><i class="fa-brands fa-twitter"></i></a>
-          <a href="#"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+
+
+        <div class="gallery-grid">
+
+
+            <!-- MEMBER 1 -->
+            <div class="cardss">
+
+                <img src="image/person_1.jpg" alt="Megan Smith">
+
+                <div class="card-overlay">
+
+                    <h4 class="member-name">Megan Smith</h4>
+
+                    <span class="member-role">Creative Director</span>
+
+                    <p class="member-bio">
+                        Lorem ipsum dolor sit amet consectetur adipisicing
+                        elit ullam reprehenderit nemo.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MEMBER 2 -->
+            <div class="cardss">
+
+                <img src="image/person_2.jpg" alt="Brooke Cagle">
+
+                <div class="card-overlay">
+
+                    <h4 class="member-name">Brooke Cagle</h4>
+
+                    <span class="member-role">Music Producer</span>
+
+                    <p class="member-bio">
+                        Lorem ipsum dolor sit amet consectetur adipisicing
+                        elit ullam reprehenderit nemo.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MEMBER 3 -->
+            <div class="cardss">
+
+                <img src="image/person_3.jpg" alt="Philip Martin">
+
+                <div class="card-overlay">
+
+                    <h4 class="member-name">Philip Martin</h4>
+
+                    <span class="member-role">Lead DJ</span>
+
+                    <p class="member-bio">
+                        Lorem ipsum dolor sit amet consectetur adipisicing
+                        elit ullam reprehenderit nemo.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MEMBER 4 -->
+            <div class="cardss">
+
+                <img src="image/person_4.jpg" alt="Sarah Jenkins">
+
+                <div class="card-overlay">
+
+                    <h4 class="member-name">Sarah Jenkins</h4>
+
+                    <span class="member-role">Sound Engineer</span>
+
+                    <p class="member-bio">
+                        Lorem ipsum dolor sit amet consectetur adipisicing
+                        elit ullam reprehenderit nemo.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MEMBER 5 -->
+            <div class="cardss">
+
+                <img src="image/person_5.jpg" alt="Jessica Bell">
+
+                <div class="card-overlay">
+
+                    <h4 class="member-name">Jessica Bell</h4>
+
+                    <span class="member-role">Event Organizer</span>
+
+                    <p class="member-bio">
+                        Lorem ipsum dolor sit amet consectetur adipisicing
+                        elit ullam reprehenderit nemo.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MEMBER 6 -->
+            <div class="cardss">
+
+                <img src="image/person_6.jpg" alt="David Miller">
+
+                <div class="card-overlay">
+
+                    <h4 class="member-name">David Miller</h4>
+
+                    <span class="member-role">Resident Host</span>
+
+                    <p class="member-bio">
+                        Lorem ipsum dolor sit amet consectetur adipisicing
+                        elit ullam reprehenderit nemo.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
         </div>
 
-        <h3 class="widget-title">Subscribe</h3>
-        <form class="subscribe-form" onsubmit="event.preventDefault();">
-          <input type="email" placeholder="Enter your email" class="subscribe-input" required />
-          <button type="submit" class="subscribe-btn">Subscribe</button>
-        </form>
-      </div>
-      <div class="footer-col">
-        <h3 class="widget-title">Watch Video</h3>
-        <div class="video-thumbnail">
-          <img src="image/dj3.jpg" alt="DJ Controller" />
-          <a href="#" class="play-btn" id="cook">
-            <i class="fa-solid fa-play"></i>
-          </a>
-        </div>
-      </div>
     </div>
-    <div class="copyright">
-      Copyright &copy;2026 All rights reserved | This template is made with <span class="heart">&#10084;</span> by Colorlib
-    </div>
-  </footer>
+    <!-- END OUR TEAM SECTION -->
 
-   
-   
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+
+            <!-- FOOTER COLUMN 1 -->
+            <div class="footer-col">
+
+                <h3 class="widget-title">About Us</h3>
+
+                <p class="about-text">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Quas animi facilis dolor rerum repellendus illo.
+                </p>
+
+                <h3 class="widget-title">Navigations</h3>
+
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="dj.html">DJs</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Top 20 of the week</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- FOOTER COLUMN 2 -->
+            <div class="footer-col">
+
+                <h3 class="widget-title">Follow Us</h3>
+
+                <div class="social-icons">
+
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+
+                </div>
+
+
+                <h3 class="widget-title">Subscribe</h3>
+
+                <form class="subscribe-form" onsubmit="event.preventDefault();">
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        class="subscribe-input"
+                        required
+                    />
+
+                    <button type="submit" class="subscribe-btn">
+                        Subscribe
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- FOOTER COLUMN 3 -->
+            <div class="footer-col">
+
+                <h3 class="widget-title">Watch Video</h3>
+
+                <div class="video-thumbnail">
+
+                    <img src="image/dj3.jpg" alt="DJ Controller">
+
+                    <a href="#" class="play-btn" id="cook" aria-label="Play video">
+                        <i class="fa-solid fa-play"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="copyright">
+
+            Copyright &copy;2026 All rights reserved |
+            This template is made with
+            <span class="heart">&#10084;</span>
+            by Colorlib
+
+        </div>
+
+    </footer>
+    <!-- END FOOTER -->
+
+
+    <script src="js/script.js"></script>
 
 </body>
 </html>

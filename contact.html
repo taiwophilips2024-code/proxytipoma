@@ -9,16 +9,34 @@
 </head>
 <body>
     <div class="navbar">
+
     <div class="logo">Dj<span class="dot">.</span></div>
-    <nav class="nav-links">
-      <a href="index.html" class="active">Home</a>
-      <a href="dj.html">DJs</a>
-      <a href="#">Shows <span class="caret">▾</span></a>
-      <a href="event.html">Events</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-      <i id="toggle" class="fa fa-bars"></i>
-    </nav>
+
+    <nav class="nav-links" id="navLinks">
+  <a href="#" class="active">Home</a>
+  <a href="dj.html">DJs</a>
+
+  <div class="shows-wrap">
+    <button type="button" id="showsBtn" aria-expanded="false" aria-controls="menu" background-color="black" onclick="menu.hidden^=1">
+      Shows <span class="caret">▾</span>
+    </button>
+    <ul id="menu" hidden>
+      <li><a href="morning.html">Morning</a></li>
+      <li><a href="drive.html">Drive</a></li>
+      <li><a href="night.html">Night</a></li>
+      <li><a href="shows.html">All Shows</a></li>
+    </ul>
+  </div>
+
+  <a href="event.html">Events</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
    </div>
     <div class="our">
         <h1 class="mainer-title">Contact Us</h1>
@@ -111,7 +129,7 @@
 
 
 
-
+  <script src="js/script.js"></script>
     
 </body>
 </html>
