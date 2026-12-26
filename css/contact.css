@@ -66,6 +66,13 @@ body {
 .nav-links a.active {
     opacity: 1;
 }
+.nav-links a:hover,
+.nav-links a.active,
+#showsBtn:hover {
+  opacity: 1;
+  color: #d19e59;
+}
+
 
 .nav-links > a,
 #showsBtn {
