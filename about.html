@@ -13,51 +13,35 @@
 </head>
 
 <body>
+<div class="navbar">
+    <div class="logo">Dj<span class="dot">.</span></div>
+    <nav class="nav-links" id="navLinks">
+  <a href="#" class="active">Home</a>
+  <a href="dj.html">DJs</a>
 
-    <!-- NAVBAR -->
-    <div class="navbar">
+  <div class="shows-wrap">
+    <button type="button" id="showsBtn" aria-expanded="false" aria-controls="menu" background-color="black" onclick="menu.hidden^=1">
+      Shows <span class="caret">▾</span>
+    </button>
+    <ul id="menu" hidden>
+      <li><a href="morning.html">Morning</a></li>
+      <li><a href="drive.html">Drive</a></li>
+      <li><a href="night.html">Night</a></li>
+      <li><a href="shows.html">All Shows</a></li>
+    </ul>
+  </div>
 
-        <div class="logo">Dj<span class="dot">.</span></div>
+  <a href="event.html">Events</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-        <nav class="nav-links" id="navLinks">
-
-            <a href="index.html" class="active">Home</a>
-
-            <a href="dj.html">DJs</a>
-
-            <div class="shows-wrap">
-
-                <button type="button" id="showsBtn" aria-expanded="false" aria-controls="menu">
-                    Shows <span class="caret">▾</span>
-                </button>
-
-                <ul id="menu" hidden>
-                    <li><a href="morning.html">Morning</a></li>
-                    <li><a href="drive.html">Drive</a></li>
-                    <li><a href="night.html">Night</a></li>
-                    <li><a href="shows.html">All Shows</a></li>
-                </ul>
-
-            </div>
-
-            <a href="event.html">Events</a>
-
-            <a href="about.html">About</a>
-
-            <a href="contact.html">Contact</a>
-
-        </nav>
-
-        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-    </div>
-    <!-- END NAVBAR -->
-
-
+</div>
     <!-- ABOUT HERO SECTION -->
     <div class="our">
 
