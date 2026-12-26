@@ -101,39 +101,44 @@ body {
 }
 
 #menu {
-    position: absolute;
-    top: calc(100% + 10px);
-    left: 0;
-    margin: 0;
-    padding: 10px 0;
-    list-style: none;
-    min-width: 170px;
-    background-color: #1a1a1a;
-    border-radius: 4px;
-    z-index: 1002;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
-}
-
-#menu li {
-    width: 100%;
-}
-
-#menu li a {
-    display: block;
-    padding: 10px 15px;
-    margin: 0;
-    color: #ffffff;
-    opacity: 0.8;
-}
-
-#menu li a:hover {
-    background-color: #292929;
-    color: #d19e59;
-    opacity: 1;
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 0;
+  min-width: 180px;
+  padding: 10px 0;
+  margin: 0;
+  list-style: none;
+  background: #111111;
+  border: 1px solid #292929;
+  border-top: 2px solid #d19e59;
+  z-index: 1100;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
 }
 
 #menu[hidden] {
-    display: none;
+  display: none;
+}
+
+#menu li {
+  width: 100%;
+}
+
+#menu li a {
+  display: block;
+  width: 100%;
+  padding: 12px 18px;
+  margin: 0;
+  color: #ffffff;
+  font-size: 14px;
+  opacity: 0.8;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+#menu li a:hover {
+  background: #222222;
+  color: #d19e59;
+  opacity: 1;
 }
 
 
