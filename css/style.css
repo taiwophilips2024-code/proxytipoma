@@ -15,6 +15,7 @@ body {
   overflow-x: hidden;
 }
 
+
 /* ================= NAVIGATION BAR ================= */
 
 .navbar {
@@ -33,6 +34,7 @@ body {
   font-size: 28px;
   font-weight: 700;
   color: #ffffff;
+  text-decoration: none;
 }
 
 .logo .dot {
@@ -69,7 +71,8 @@ body {
   color: #d19e59;
 }
 
-/* SHOWS DROPDOWN */
+
+/* ================= SHOWS DROPDOWN ================= */
 
 .shows-wrap {
   position: relative;
@@ -97,7 +100,7 @@ body {
 }
 
 #menu[hidden] {
-  display: none;
+  display: none !important;
 }
 
 #menu li {
@@ -122,7 +125,8 @@ body {
   opacity: 1;
 }
 
-/* HAMBURGER */
+
+/* ================= HAMBURGER MENU ================= */
 
 .hamburger {
   display: none;
@@ -146,6 +150,7 @@ body {
   transition: 0.3s ease;
 }
 
+
 /* ================= HERO SECTION ================= */
 
 .hero-container {
@@ -161,10 +166,12 @@ body {
   align-items: center;
   justify-content: center;
   padding: 0 60px;
+  min-width: 0;
 }
 
 .content {
   max-width: 500px;
+  width: 100%;
 }
 
 .main-title {
@@ -201,7 +208,9 @@ body {
 
 .right-side {
   width: 100%;
-  height: 100%;
+  min-width: 0;
+  min-height: 100vh;
+  overflow: hidden;
 }
 
 .hero-img {
@@ -209,7 +218,9 @@ body {
   width: 100%;
   height: 100vh;
   object-fit: cover;
+  object-position: center;
 }
+
 
 /* ================= EVENT SECTION ================= */
 
@@ -311,6 +322,7 @@ p {
   color: #d1a13b;
 }
 
+
 /* ================= EVENTS GRID ================= */
 
 .events-section {
@@ -370,6 +382,7 @@ p {
   z-index: 2;
 }
 
+
 /* ================= LOVE SECTION ================= */
 
 .love {
@@ -413,6 +426,7 @@ h5 {
   line-height: 1.6;
   margin: 0 0 20px;
 }
+
 
 /* ================= MUSIC SECTION ================= */
 
@@ -515,6 +529,7 @@ h5 {
   background-color: #d89c3f;
 }
 
+
 /* ================= FOOTER ================= */
 
 .footer {
@@ -592,6 +607,7 @@ h5 {
 .subscribe-form {
   display: flex;
   max-width: 320px;
+  width: 100%;
 }
 
 .subscribe-input {
@@ -666,11 +682,13 @@ h5 {
   text-align: center;
   font-size: 13px;
   color: #777777;
+  line-height: 1.8;
 }
 
 .copyright .heart {
   color: #ff4d4d;
 }
+
 
 /* ================= DJ SECTION ================= */
 
@@ -803,9 +821,13 @@ h5 {
   opacity: 1;
 }
 
-/* ================= RESPONSIVE DESIGN ================= */
+
+/* ================= TABLET RESPONSIVENESS ================= */
 
 @media (max-width: 1000px) {
+
+  /* NAVIGATION */
+
   .navbar {
     position: relative;
     top: 0;
@@ -863,6 +885,8 @@ h5 {
     box-shadow: none;
   }
 
+  /* HAMBURGER ANIMATION */
+
   .hamburger.toggle span:nth-child(1) {
     transform: translateY(9.5px) rotate(45deg);
   }
@@ -875,18 +899,30 @@ h5 {
     transform: translateY(-9.5px) rotate(-45deg);
   }
 
+  /* HERO */
+
   .hero-container {
     grid-template-columns: 1fr;
-    height: auto;
+    min-height: auto;
   }
 
   .left-side {
-    min-height: 450px;
+    min-height: 400px;
+    padding: 70px 25px;
+  }
+
+  .right-side {
+    width: 100%;
+    min-height: 0;
+    height: auto;
   }
 
   .hero-img {
+    width: 100%;
     height: 500px;
   }
+
+  /* OTHER SECTIONS */
 
   .events-grid {
     grid-template-columns: 1fr 1fr;
@@ -909,9 +945,11 @@ h5 {
   }
 }
 
-/* TABLETS AND MOBILE */
+
+/* ================= TABLETS AND MOBILE ================= */
 
 @media (max-width: 768px) {
+
   .navbar {
     padding: 20px 6%;
   }
@@ -920,18 +958,49 @@ h5 {
     font-size: 24px;
   }
 
+  /* HERO SECTION */
+
+  .hero-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: auto;
+    height: auto;
+  }
+
   .left-side {
-    padding: 70px 25px;
-    min-height: 400px;
+    width: 100%;
+    min-height: 350px;
+    padding: 50px 25px;
   }
 
   .main-title {
     font-size: 42px;
   }
 
-  .hero-img {
-    height: 400px;
+  .right-side {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: transparent;
   }
+
+  .hero-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    object-fit: cover;
+    object-position: center;
+    margin: 0;
+  }
+
+  /* EVENT SECTION */
 
   .event {
     padding: 100px 20px 60px;
@@ -946,6 +1015,8 @@ h5 {
     padding-top: 60px;
   }
 
+  /* EVENTS GRID */
+
   .events-grid {
     grid-template-columns: 1fr;
   }
@@ -958,6 +1029,8 @@ h5 {
   .right-column {
     gap: 25px;
   }
+
+  /* LOVE SECTION */
 
   .container-love {
     flex-direction: column;
@@ -979,6 +1052,8 @@ h5 {
   .love {
     padding: 70px 25px;
   }
+
+  /* MUSIC SECTION */
 
   .music-section {
     flex-direction: column;
@@ -1010,6 +1085,8 @@ h5 {
     padding: 30px 0 0;
   }
 
+  /* DJ SECTION */
+
   .our {
     padding: 100px 20px 0;
   }
@@ -1032,27 +1109,51 @@ h5 {
     padding: 50px 25px;
   }
 
+  /* FOOTER */
+
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 35px;
   }
 }
 
-/* SMALL MOBILE PHONES */
+
+/* ================= SMALL MOBILE PHONES ================= */
 
 @media (max-width: 480px) {
+
+  /* HERO */
+
+  .hero-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .left-side {
+    width: 100%;
+    min-height: 320px;
+    padding: 45px 20px;
+  }
+
   .main-title {
     font-size: 34px;
   }
 
-  .left-side {
-    min-height: 350px;
-    padding: 50px 20px;
+  .right-side {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    background: transparent;
   }
 
   .hero-img {
-    height: 320px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
   }
+
+  /* EVENTS */
 
   .event h4 {
     font-size: 25px;
@@ -1061,6 +1162,8 @@ h5 {
   .section-header h2 {
     font-size: 26px;
   }
+
+  /* LOVE SECTION */
 
   .imgs img {
     height: 300px;
@@ -1074,6 +1177,8 @@ h5 {
     font-size: 16px;
   }
 
+  /* MUSIC */
+
   .music-img {
     height: 300px;
   }
@@ -1081,6 +1186,8 @@ h5 {
   .title {
     font-size: 1.6rem;
   }
+
+  /* DJ SECTION */
 
   .mainer-title {
     font-size: 36px;
@@ -1090,6 +1197,8 @@ h5 {
     grid-template-columns: 1fr;
     padding: 40px 20px;
   }
+
+  /* FOOTER */
 
   .footer-grid {
     grid-template-columns: 1fr;
